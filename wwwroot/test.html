@@ -1,0 +1,13 @@
+<html>
+<body>
+  <div id="app">
+  </div>
+ 
+  <script src="_framework/blazor.server.js" autostart="false"></script>
+  <script>
+    Blazor.start().then(() => {
+      Blazor.rootComponents.add(document.getElementById("app"), "blazor-counter", {});
+    });
+  </script>
+</body>
+</html>
